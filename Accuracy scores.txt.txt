@@ -1,0 +1,3 @@
+Model 1: Logistic Regression: Accuracy score =0.9961
+Model 2: Random Forest      : Accuracy score =0.9985
+Model 3: XGBoost            : Accuracy score =0.9992
